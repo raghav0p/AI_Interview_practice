@@ -1,0 +1,191 @@
+# AI Public Speaking Coach - Complete Requirements
+# ================================================
+# Production-ready dependencies for integrated system
+# Python 3.8+ required
+
+# ============================================================================
+# COMPUTER VISION - Body Language Analysis
+# ============================================================================
+
+# MediaPipe for pose, face, and hand landmark detection
+mediapipe==0.10.21
+
+# OpenCV for video capture and processing
+opencv-python==4.8.1.78
+
+# Alternative: opencv-contrib-python for additional features
+# opencv-contrib-python==4.8.1
+
+
+# ============================================================================
+# AUDIO PROCESSING - Verbal Communication Analysis
+# ============================================================================
+
+# PyAudio for real-time audio capture
+pyaudio==0.2.13
+
+# Librosa for audio feature extraction (MFCCs, spectral features)
+librosa==0.10.1
+
+# Whisper AI for speech-to-text transcription
+openai-whisper==20231117
+
+# Parselmouth (Praat Python wrapper) for pitch and HNR analysis
+praat-parselmouth==0.4.3
+
+# SoundFile for audio I/O (librosa dependency)
+soundfile==0.12.1
+
+# Resampy for audio resampling (librosa dependency)
+resampy==0.4.2
+
+# AudioRead for reading various audio formats
+audioread==3.0.1
+
+# NumAudio for additional audio processing
+# numba==0.58.1  # Optional: accelerates librosa
+
+
+# ============================================================================
+# NUMERICAL COMPUTATION & ANALYSIS
+# ============================================================================
+
+# NumPy for array operations
+numpy==1.24.3
+
+# SciPy for signal processing and distance calculations
+scipy==1.11.4
+
+
+# ============================================================================
+# MACHINE LEARNING & NLP
+# ============================================================================
+
+# PyTorch (required for Whisper)
+torch==2.1.0
+torchaudio==2.1.0
+
+# Transformers (Whisper dependency)
+transformers==4.35.0
+
+# Tokenizers (fast tokenization)
+tokenizers==0.15.0
+
+
+# ============================================================================
+# DATA STRUCTURES & UTILITIES
+# ============================================================================
+
+# Dataclasses (built-in for Python 3.7+, but listed for clarity)
+# dataclasses==0.6  # Only needed for Python 3.6
+
+# Collections (built-in)
+# typing (built-in for Python 3.5+)
+
+
+# ============================================================================
+# FILE I/O & SERIALIZATION
+# ============================================================================
+
+# For saving/loading configuration
+pyyaml==6.0.1
+
+# For generating PDF reports (optional)
+# reportlab==4.0.7
+
+# For JSON handling (built-in, but enhanced version available)
+# ujson==5.9.0  # Optional: faster JSON
+
+
+# ============================================================================
+# DEVELOPMENT & TESTING
+# ============================================================================
+
+# Testing framework
+pytest==7.4.3
+
+# Code formatting
+black==23.12.0
+
+# Linting
+pylint==3.0.3
+flake8==6.1.0
+
+# Type checking
+mypy==1.7.1
+
+
+# ============================================================================
+# OPTIONAL ENHANCEMENTS
+# ============================================================================
+
+# GPU acceleration for Whisper (if CUDA available)
+# torch==2.1.0+cu118 -f https://download.pytorch.org/whl/torch_stable.html
+
+# Advanced audio processing
+# pydub==0.25.1
+
+# Voice activity detection (alternative to custom implementation)
+# webrtcvad==2.0.10
+
+# Faster inference for Whisper
+# faster-whisper==0.10.0
+
+# Progress bars for long operations
+# tqdm==4.66.1
+
+# Logging
+# colorlog==6.8.0
+
+
+# ============================================================================
+# PLATFORM-SPECIFIC NOTES
+# ============================================================================
+
+# macOS: Install portaudio first
+#   brew install portaudio
+#   pip install pyaudio
+
+# Windows: Use pre-built wheels
+#   pip install pipwin
+#   pipwin install pyaudio
+
+# Linux: Install system dependencies
+#   sudo apt-get install portaudio19-dev python3-pyaudio
+#   sudo apt-get install ffmpeg  # For audio processing
+#   pip install pyaudio
+
+
+# ============================================================================
+# VERSION NOTES
+# ============================================================================
+
+# Python Version: 3.8, 3.9, 3.10, or 3.11 recommended
+# Python 3.12: Some dependencies may not have wheels yet
+# Python 3.7: End of life, not recommended
+
+# Tested on:
+# - Python 3.10.12
+# - Ubuntu 22.04 LTS
+# - macOS 13 (Ventura)
+# - Windows 11
+
+
+# ============================================================================
+# INSTALLATION COMMANDS
+# ============================================================================
+
+# Full install:
+#   pip install -r requirements.txt
+
+# Minimal install (core only):
+#   pip install mediapipe opencv-python pyaudio librosa openai-whisper praat-parselmouth numpy scipy
+
+# Development install:
+#   pip install -r requirements.txt
+#   pip install pytest black pylint mypy
+
+flask==3.0.0
+flask-cors==4.0.0
+flask-socketio==5.3.6
+eventlet==0.33.3
